@@ -1,3 +1,5 @@
+> **The One 系列**：本仓库为 The One 体系成员，相关仓库：[the-one-mobile](https://github.com/yuanquanlink/the-one-mobile) · [the-one-dsh-plugins](https://github.com/yuanquanlink/the-one-dsh-plugins) · [genesis-os](https://github.com/yuanquanlink/genesis-os) · [agent-hub](https://github.com/yuanquanlink/agent-hub)。
+
 # The One Life
 
 **一套开箱即用的像素风个人生活工作台（Local-First PWA），支持桌面端、Android、iPhone 与 HarmonyOS 浏览器。**
