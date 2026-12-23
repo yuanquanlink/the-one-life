@@ -49,3 +49,17 @@ pnpm lint
 - [原始版本记录](docs/SOURCE-HISTORY.md)
 - [原 README](docs/README-original.md)
 - [HarmonyOS 安装说明](HARMONYOS.md)
+
+## 开发历程
+
+The One Life 从 2026-07-30 的像素工作台起步，07-31 重构手机端，08-24 加入今日航线、专注舱和周趋势，11-21 另有一个账户演示页。
+
+仓库 `docs/` 里已经有归档说明、原始提交标题和归档验证。下面这些文档补充仓库里没有的内容：每次提交具体改了什么、归档时丢失的 08-25 交接说明，以及账户演示页。
+
+- [开发历程](docs/development-history.md)
+- [专注舱与后台计时问题](docs/design/focus-timer-and-background.md)
+- [原始交接说明摘要（08-25）](docs/verification/handoff-2026-08-25.md)
+- 小部分：[账户演示页](docs/parts/account-demo.md) · [今日航线与能量打卡](docs/parts/daily-route-and-energy.md) · [手机端底部面板与折叠表单](docs/parts/mobile-shell.md)
+- 截图：[`docs/history-assets/`](docs/history-assets/)
+
+> 本仓库的归档文件直接放在根目录，校验值记录在 `docs/SOURCE-MANIFEST.json`。新增的开发历程文档放在 `docs/` 下的新子目录和新文件中，不改动清单里已有的文件，因此不会影响清单中的校验值。
